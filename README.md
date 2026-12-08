@@ -111,6 +111,6 @@ The project uses `streamlit` for the web interface and `scikit-learn` for text v
 python -m pip install -r requirements.txt
 ```
 
-## Limitations
+## NOTE
 
 Answers are limited to the 30 entries in the knowledge base. TF-IDF matching is based on shared words and phrases, so it can miss paraphrases or return a related but incorrect answer. Review and expand the knowledge base to improve coverage.
