@@ -1,0 +1,349 @@
+[
+  {
+    "question": "What is Python?",
+    "keywords": [
+      "python",
+      "programming language",
+      "interpreted",
+      "high level",
+      "general purpose"
+    ],
+    "answer": "Python is a high-level, interpreted, general-purpose programming language known for its simple syntax and readability. It is widely used in web development, automation, data science, artificial intelligence and machine learning."
+  },
+  {
+    "question": "What are Python lists?",
+    "keywords": [
+      "list",
+      "collection",
+      "mutable",
+      "ordered",
+      "square brackets",
+      "changeable"
+    ],
+    "answer": "A list is an ordered and mutable collection in Python. It allows duplicate elements and can store different data types. Lists are created using square brackets []."
+  },
+  {
+    "question": "What is a tuple?",
+    "keywords": [
+      "tuple",
+      "collection",
+      "immutable",
+      "ordered",
+      "parentheses",
+      "unchangeable"
+    ],
+    "answer": "A tuple is an ordered and immutable collection in Python. It allows duplicate elements and can store different data types. Tuples are generally created using parentheses ()."
+  },
+  {
+    "question": "What is the difference between a list and a tuple?",
+    "keywords": [
+      "list",
+      "tuple",
+      "difference",
+      "comparison",
+      "mutable",
+      "immutable",
+      "ordered",
+      "square brackets",
+      "parentheses"
+    ],
+    "answer": "The main difference is that lists are mutable, meaning their elements can be modified after creation, whereas tuples are immutable. Lists use square brackets [], while tuples generally use parentheses (). Both are ordered collections and allow duplicate elements."
+  },
+  {
+    "question": "What is a dictionary in Python?",
+    "keywords": [
+      "dictionary",
+      "dict",
+      "key value",
+      "mapping",
+      "mutable",
+      "curly braces"
+    ],
+    "answer": "A dictionary is a mutable collection that stores data in key-value pairs. Each key must be unique. Dictionaries are generally created using curly braces {}."
+  },
+  {
+    "question": "What is a set in Python?",
+    "keywords": [
+      "set",
+      "unique",
+      "unordered",
+      "duplicates",
+      "collection"
+    ],
+    "answer": "A set is an unordered collection of unique elements in Python. It automatically removes duplicate values and supports mathematical operations such as union, intersection and difference."
+  },
+  {
+    "question": "What is a function in Python?",
+    "keywords": [
+      "function",
+      "def",
+      "reusable",
+      "code block",
+      "parameters",
+      "return"
+    ],
+    "answer": "A function is a reusable block of code that performs a specific task. Functions are defined using the def keyword. They can accept parameters and return values."
+  },
+  {
+    "question": "What is a lambda function?",
+    "keywords": [
+      "lambda",
+      "anonymous function",
+      "single expression",
+      "function"
+    ],
+    "answer": "A lambda function is a small anonymous function defined using the lambda keyword. It can contain a single expression and is useful for short operations."
+  },
+  {
+    "question": "What is object oriented programming in Python?",
+    "keywords": [
+      "oops",
+      "object oriented programming",
+      "class",
+      "object",
+      "encapsulation",
+      "inheritance",
+      "polymorphism",
+      "abstraction"
+    ],
+    "answer": "Object-oriented programming is a programming paradigm based on classes and objects. It supports four major concepts: encapsulation, inheritance, polymorphism and abstraction."
+  },
+  {
+    "question": "What is a class in Python?",
+    "keywords": [
+      "class",
+      "blueprint",
+      "object",
+      "attributes",
+      "methods"
+    ],
+    "answer": "A class is a blueprint for creating objects. It defines attributes and methods that its objects can use."
+  },
+  {
+    "question": "What is an object in Python?",
+    "keywords": [
+      "object",
+      "instance",
+      "class",
+      "attributes",
+      "methods"
+    ],
+    "answer": "An object is an instance of a class. It contains data through attributes and provides functionality through methods."
+  },
+  {
+    "question": "What is inheritance?",
+    "keywords": [
+      "inheritance",
+      "parent class",
+      "child class",
+      "base class",
+      "derived class",
+      "code reuse"
+    ],
+    "answer": "Inheritance allows a class to acquire attributes and methods from another class. It promotes code reusability and helps establish relationships between classes."
+  },
+  {
+    "question": "What is polymorphism?",
+    "keywords": [
+      "polymorphism",
+      "many forms",
+      "method overriding",
+      "same interface",
+      "oops"
+    ],
+    "answer": "Polymorphism means many forms. It allows different objects to respond to the same method or interface in different ways."
+  },
+  {
+    "question": "What is encapsulation?",
+    "keywords": [
+      "encapsulation",
+      "data hiding",
+      "class",
+      "methods",
+      "oops"
+    ],
+    "answer": "Encapsulation is the concept of bundling data and methods together inside a class and controlling access to the internal state of an object."
+  },
+  {
+    "question": "What is abstraction?",
+    "keywords": [
+      "abstraction",
+      "hiding implementation",
+      "essential features",
+      "oops"
+    ],
+    "answer": "Abstraction means hiding implementation details and exposing only essential functionality. Python supports abstraction through abstract classes and methods using the abc module."
+  },
+  {
+    "question": "What is exception handling?",
+    "keywords": [
+      "exception",
+      "error",
+      "try",
+      "except",
+      "finally",
+      "else",
+      "runtime error"
+    ],
+    "answer": "Exception handling is used to manage runtime errors and prevent unexpected program termination. Python provides try, except, else and finally blocks to handle exceptions."
+  },
+  {
+    "question": "What is a loop in Python?",
+    "keywords": [
+      "loop",
+      "for",
+      "while",
+      "iteration",
+      "repetition"
+    ],
+    "answer": "A loop allows a block of code to execute repeatedly. Python supports for loops, which iterate over sequences, and while loops, which execute while a condition remains true."
+  },
+  {
+    "question": "What is the difference between for loop and while loop?",
+    "keywords": [
+      "for loop",
+      "while loop",
+      "difference",
+      "iteration",
+      "condition"
+    ],
+    "answer": "A for loop is generally used to iterate over a sequence or iterable, whereas a while loop continues executing as long as a specified condition is true."
+  },
+  {
+    "question": "What is a module in Python?",
+    "keywords": [
+      "module",
+      "import",
+      "python file",
+      "functions",
+      "classes",
+      "reusability"
+    ],
+    "answer": "A module is a Python file containing functions, variables and classes that can be reused in another Python program using the import statement."
+  },
+  {
+    "question": "What are packages in Python?",
+    "keywords": [
+      "package",
+      "packages",
+      "python package",
+      "python packages",
+      "modules",
+      "module collection",
+      "directory",
+      "organize code",
+      "import",
+      "pip",
+      "library"
+    ],
+    "answer": "A Python package is a directory that groups related modules and subpackages. Packages help organize larger programs, and you can import code from them. Many third-party packages can be installed with pip."
+  },
+  {
+    "question": "What is the difference between == and is?",
+    "keywords": [
+      "comparison",
+      "identity",
+      "equality",
+      "equal values",
+      "same object"
+    ],
+    "answer": "The == operator checks whether two objects have equal values, whereas the is operator checks whether two variables refer to the same object in memory."
+  },
+  {
+    "question": "What is list comprehension?",
+    "keywords": [
+      "list comprehension",
+      "short syntax",
+      "list creation",
+      "for loop",
+      "condition"
+    ],
+    "answer": "List comprehension is a concise way to create lists using an expression followed by a for loop and an optional condition."
+  },
+  {
+    "question": "What is a decorator in Python?",
+    "keywords": [
+      "decorator",
+      "wrapper",
+      "function",
+      "modify behavior",
+      "higher order function"
+    ],
+    "answer": "A decorator is a function that modifies or extends the behavior of another function without directly changing its source code."
+  },
+  {
+    "question": "What is pip in Python?",
+    "keywords": [
+      "pip",
+      "package installer",
+      "install",
+      "libraries",
+      "third party"
+    ],
+    "answer": "pip is Python's package installer. It is used to install and manage third-party Python packages."
+  },
+  {
+    "question": "What is the difference between append and extend?",
+    "keywords": [
+      "append",
+      "extend",
+      "list methods",
+      "add elements",
+      "list"
+    ],
+    "answer": "append() adds a single element to the end of a list, whereas extend() adds each element from an iterable to the list."
+  },
+  {
+    "question": "What is a constructor in Python?",
+    "keywords": [
+      "constructor",
+      "init",
+      "initialization",
+      "object",
+      "class"
+    ],
+    "answer": "A constructor is used to initialize an object's attributes when it is created. In Python, the __init__() method commonly performs this initialization."
+  },
+  {
+    "question": "What is the difference between break and continue?",
+    "keywords": [
+      "break",
+      "continue",
+      "loop control",
+      "iteration"
+    ],
+    "answer": "The break statement terminates the nearest enclosing loop, whereas continue skips the remaining statements in the current iteration and moves to the next iteration."
+  },
+  {
+    "question": "What is type casting in Python?",
+    "keywords": [
+      "type casting",
+      "type conversion",
+      "int",
+      "float",
+      "str",
+      "data types"
+    ],
+    "answer": "Type casting is the process of converting a value from one data type to another. Python provides functions such as int(), float() and str() for explicit type conversion."
+  },
+  {
+    "question": "What is recursion in Python?",
+    "keywords": [
+      "recursion",
+      "recursive function",
+      "function calls itself",
+      "base condition"
+    ],
+    "answer": "Recursion is a technique in which a function calls itself to solve a problem. A recursive function needs a base condition to stop further recursive calls."
+  },
+  {
+    "question": "What is a variable in Python?",
+    "keywords": [
+      "variable",
+      "value",
+      "data storage",
+      "assignment"
+    ],
+    "answer": "A variable is a name that refers to a value or object in Python. Variables are created through assignment, and Python is dynamically typed."
+  }
+]
